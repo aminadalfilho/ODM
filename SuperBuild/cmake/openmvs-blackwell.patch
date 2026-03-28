@@ -2,7 +2,7 @@ diff --git a/libs/Common/UtilCUDA.cpp b/libs/Common/UtilCUDA.cpp
 index f6b2025..156e08b 100644
 --- a/libs/Common/UtilCUDA.cpp
 +++ b/libs/Common/UtilCUDA.cpp
-@@ -50,6 +50,16 @@ int _convertSMVer2Cores(int major, int minor)
+@@ -50,6 +50,17 @@ int _convertSMVer2Cores(int major, int minor)
  		{0x70, 64 }, // Volta Generation (SM 7.0) GV100 class
  		{0x72, 64 }, // Volta Generation (SM 7.2) GV10B class
  		{0x75, 64 }, // Turing Generation (SM 7.5) TU1xx class
@@ -11,11 +11,12 @@ index f6b2025..156e08b 100644
 +		{0x87, 128}, // Ampere Generation (SM 8.7) GA10B class (Jetson Orin)
 +		{0x89, 128}, // Ada Lovelace Generation (SM 8.9) AD10x class
 +		{0x90, 128}, // Hopper Generation (SM 9.0) GH100 class
-+		{0xA0, 128}, // Blackwell Generation (SM 10.0) GB100 class
-+		{0xA1, 128}, // Blackwell Generation (SM 10.1) GB10x class
-+		{0xA3, 128}, // Blackwell Generation (SM 10.3) GB10x class
-+		{0xC0, 128}, // Blackwell Ultra / Thorpe (SM 12.0)
-+		{0xC1, 128}, // Blackwell Ultra / Thorpe (SM 12.1)
++		{0xA0, 128}, // Blackwell Generation (SM 10.0) GB200/B200 class
++		{0xA1, 128}, // Blackwell Generation (SM 10.1) GB20x class
++		{0xA3, 128}, // Blackwell Generation (SM 10.3) GB300/B300 class
++		{0xB0, 128}, // Thor Generation (SM 11.0) Jetson Thor class
++		{0xC0, 128}, // Blackwell GeForce/RTX PRO (SM 12.0) RTX 5090/5080/PRO class
++		{0xC1, 128}, // Blackwell GeForce/RTX PRO (SM 12.1) GB10 DGX Spark class
  		{-1, -1}
  	};
- 
+
