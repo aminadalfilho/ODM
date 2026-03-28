@@ -56,6 +56,7 @@ ExternalProject_Add(${_proj_name}
   GIT_TAG           355
   #--Update/Patch step----------
   UPDATE_COMMAND    ""
+  PATCH_COMMAND     git apply "${CMAKE_MODULE_PATH}/openmvs-blackwell.patch"
   #--Configure step-------------
   SOURCE_DIR        ${SB_SOURCE_DIR}/${_proj_name}
   CMAKE_ARGS
