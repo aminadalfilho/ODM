@@ -130,6 +130,8 @@ installreqs() {
     set -e
 
     # edt requires numpy to build
+    # IMPORTANT: must match version in requirements.txt so SuperBuild GDAL
+    # compiles against the same NumPy ABI used at runtime
     venv/bin/pip install numpy==2.3.2
     set +e
 }
@@ -138,7 +140,7 @@ installpython() {
     echo "Installing Python requirements with compiled GDAL"
     cd /code
     export GDAL_CONFIG=${RUNPATH}/SuperBuild/install/bin/gdal-config
-    
+
     set -e
     venv/bin/pip install -r requirements.txt --ignore-installed
     set +e

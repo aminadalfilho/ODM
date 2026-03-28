@@ -18,6 +18,8 @@ ExternalProject_Add(${_proj_name}
     -DCMAKE_INSTALL_PREFIX:PATH=${SB_INSTALL_DIR}
     -DGDAL_PYTHON_INSTALL_PREFIX=${SB_INSTALL_DIR}
     -DBUILD_PYTHON_BINDINGS=ON
+    -DPython_ROOT=${PROJECT_SOURCE_DIR}/../venv
+    -DPython_FIND_VIRTUALENV=ONLY
     ${WIN32_CMAKE_ARGS}
   #--Build step-----------------
   BINARY_DIR        ${_SB_BINARY_DIR}
